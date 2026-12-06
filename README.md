@@ -107,6 +107,7 @@ A curated list of awesome open source workflow engines
 * [Google Cloud Workflows](https://cloud.google.com/workflows/) - Combine Google Cloud services and APIs to  build reliable applications, process automation, and data and machine learning pipelines.
 * [Inngest](https://www.inngest.com/) - A scalable, event-driven durable execution platform
 * [Zenaton](https://zenaton.com) - Workflow engine for data processes and background jobs available in PHP, Node.js, Python and Ruby.
+* [devops-registry-status-mcp](https://github.com/theluckystrike/devops-registry-status-mcp) - Zero-key MCP server for checking live operational status across CI/CD services and container registries.
 
 
 ## Library (embedded usage)
