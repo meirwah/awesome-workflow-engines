@@ -107,6 +107,7 @@ A curated list of awesome open source workflow engines
 * [Google Cloud Workflows](https://cloud.google.com/workflows/) - Combine Google Cloud services and APIs to  build reliable applications, process automation, and data and machine learning pipelines.
 * [Inngest](https://www.inngest.com/) - A scalable, event-driven durable execution platform
 * [Zenaton](https://zenaton.com) - Workflow engine for data processes and background jobs available in PHP, Node.js, Python and Ruby.
+* [Momentum AI Managed Agents](https://agents.needmomentum.com) - Managed 24/7 AI workflow operators for lead response, qualification, booking, CRM sync, and operational QA with human approval gates.
 
 
 ## Library (embedded usage)
